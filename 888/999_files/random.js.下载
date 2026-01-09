@@ -1,0 +1,3 @@
+var posts=["posts/8457.html","posts/d1d.html","posts/536e.html","posts/337a.html","posts/b26f.html","posts/df2a.html","posts/3290.html","posts/94a6.html","posts/2727.html","posts/43867.html","posts/c5be.html","posts/64332.html","posts/94a6.html"];function toRandomPost(){
+    pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);
+  };
